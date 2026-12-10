@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investigator Workstation | Operation: Loadout</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="desktop">
+  <div id="icons">
+    <button class="dicon" data-open="explorer"><span class="glyph folder"></span><span>Digital_Evidence</span></button>
+    <button class="dicon" data-open="notes"><span class="glyph note"></span><span>Case Notes</span></button>
+    <button class="dicon" data-open="timeline"><span class="glyph tool t-time"></span><span>Timeline Explorer</span></button>
+    <button class="dicon" data-open="search"><span class="glyph tool t-search"></span><span>Keyword Search</span></button>
+    <button class="dicon" data-open="logs"><span class="glyph tool t-log"></span><span>Log Analyser</span></button>
+    <button class="dicon" data-open="comms"><span class="glyph tool t-comms"></span><span>Comms Analyser</span></button>
+    <button class="dicon" data-open="hex"><span class="glyph tool t-hex"></span><span>Hex Viewer</span></button>
+    <button class="dicon" data-open="hash"><span class="glyph tool t-hash"></span><span>Hash Calculator</span></button>
+  </div>
+  <div id="brand">OPERATION: LOADOUT<small>Forensic workstation &middot; read-only evidence copy</small></div>
+  <div id="windows"></div>
+</div>
+<div id="taskbar">
+  <div id="start">&#9670; FORENSIC WS</div>
+  <div id="tasks"></div>
+  <div id="clock"></div>
+</div>
+<div id="ctx" class="hidden"></div>
+<noscript>This workstation needs JavaScript.</noscript>
+<script src="js/evidence.js"></script>
+<script src="js/app.js"></script>
+<script src="js/tools.js"></script>
+</body>
+</html>
